@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<title>PREPD website drafts, for feedback</title>
+<meta name="description" content="Four draft designs for the PREPD website. Not the shop. Nothing here can be ordered.">
+<meta name="theme-color" content="#d6d2ca">
+<style>
+  :root {
+    --ground: #d6d2ca;
+    --panel: #eeebe4;
+    --ink: #141414;
+    --ink2: #4a4741;
+    --accent: #ff4a1c;
+    --rule: #141414;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--ground);
+    color: var(--ink);
+    font: 400 1.0625rem/1.55 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  .kicker {
+    margin: 0 0 1rem;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink2);
+  }
+  .kicker::before {
+    content: "";
+    display: inline-block;
+    width: 0.6em;
+    height: 0.6em;
+    margin-right: 0.6em;
+    background: var(--accent);
+  }
+  h1 {
+    margin: 0 0 1.25rem;
+    font: 900 clamp(2.4rem, 10vw, 4.25rem)/0.94 "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+  }
+  h2 {
+    margin: 3rem 0 1rem;
+    padding-top: 0.75rem;
+    border-top: 3px solid var(--rule);
+    font: 800 1.5rem/1.1 "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
+  }
+  p { margin: 0 0 1rem; }
+  .lede { font-size: 1.1875rem; max-width: 36rem; }
+  .note {
+    margin: 1.5rem 0 0;
+    padding: 0.9rem 1rem;
+    background: var(--panel);
+    border-left: 6px solid var(--accent);
+  }
+  ol, ul { margin: 0 0 1rem; padding-left: 1.3rem; }
+  li { margin-bottom: 0.5rem; }
+  .cards { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.9rem; }
+  .cards li { margin: 0; }
+  .card {
+    display: grid;
+    grid-template-columns: 3.25rem 1fr;
+    gap: 0.25rem 1rem;
+    align-items: start;
+    min-height: 44px;
+    padding: 1rem 1.1rem;
+    background: var(--panel);
+    border: 2px solid var(--rule);
+    color: inherit;
+    text-decoration: none;
+  }
+  .card:hover { background: #fff; }
+  .card:focus-visible { outline: 4px solid var(--accent); outline-offset: 3px; }
+  .num {
+    grid-row: 1 / span 2;
+    font: 900 2.75rem/1 "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+    color: var(--accent);
+  }
+  .name {
+    font: 800 1.35rem/1.15 "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.01em;
+  }
+  .desc { grid-column: 2; color: var(--ink2); font-size: 1rem; }
+  .open { grid-column: 2; font-weight: 700; text-decoration: underline; text-underline-offset: 0.2em; }
+  .questions li { margin-bottom: 0.8rem; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--ink2); color: var(--ink2); font-size: 0.9375rem; }
+  @media (prefers-reduced-motion: no-preference) {
+    .card { transition: background 0.15s; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <p class="kicker">Design drafts, not the shop</p>
+  <h1>Four ways the PREPD site could look</h1>
+  <p class="lede">PREPD is a small pocket device that makes its own Wi-Fi. When the internet is down, every phone nearby can read an offline library of first aid, maps and how-to guides. These are four drafts of its website.</p>
+  <p class="note"><strong>Nothing here can be ordered.</strong> The sign-up form on each page only previews what would happen and sends nothing. The pictures are computer renders, not photographs.</p>
+
+  <h2>How to look</h2>
+  <ol>
+    <li>Open each one on your phone. If you can, open them on a computer too.</li>
+    <li>Scroll slowly. The device builds itself from its parts as you scroll.</li>
+    <li>Spend about a minute on each, then jot down your answers below.</li>
+    <li>If your phone is set to reduce motion, you will see a still version instead. That is expected.</li>
+  </ol>
+
+  <h2>The four drafts</h2>
+  <ul class="cards">
+    <li><a class="card" href="01-teardown/"><span class="num" aria-hidden="true">1</span><span class="name">Dark teardown</span><span class="desc">A dark page. The device starts pulled apart, with labels, and closes into its case.</span><span class="open">Open draft 1</span></a></li>
+    <li><a class="card" href="02-workbench/"><span class="num" aria-hidden="true">2</span><span class="name">Concrete workbench</span><span class="desc">A light grey workbench. A parts list fills in as each piece goes on.</span><span class="open">Open draft 2</span></a></li>
+    <li><a class="card" href="03-hi-vis/"><span class="num" aria-hidden="true">3</span><span class="name">Hi-vis orange</span><span class="desc">Bright safety orange. A huge close-up of the lid pulls back to show a keyring-sized case.</span><span class="open">Open draft 3</span></a></li>
+    <li><a class="card" href="04-hybrid/"><span class="num" aria-hidden="true">4</span><span class="name">Orange into concrete</span><span class="desc">Starts orange, then opens into the workbench as the parts assemble, then shows what it looks like on a phone.</span><span class="open">Open draft 4</span></a></li>
+  </ul>
+
+  <h2>Tell us</h2>
+  <p>Honest first reactions are the most useful. Please answer for each draft you open, and send your notes to whoever shared this link.</p>
+  <ol class="questions">
+    <li>After a minute, what is this product, in your own words?</li>
+    <li>What do you think arrives in the box, and what does it cost?</li>
+    <li>Did anything confuse you, feel slow or jumpy, or get in the way of the words?</li>
+    <li>Which one made you trust it most? Which one would you show a friend?</li>
+    <li>Would you put your email into the sign-up form? What would put you off?</li>
+    <li>What kind of phone were you using?</li>
+  </ol>
+
+  <footer>
+    <p>Off Grid Node Technologies Ltd., British Columbia, Canada. Working drafts for review. Please do not share this link widely.</p>
+  </footer>
+</main>
+</body>
+</html>

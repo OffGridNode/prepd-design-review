@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PREPD: answers for the day the internet goes out</title>
+<meta name="description" content="PREPD is a small Wi-Fi device that holds an offline library for every phone nearby. CA$149. Join the waitlist.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b1511">
+<script>
+(function () {
+  var d = document.documentElement;
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var gl = false;
+  try {
+    gl = !!(window.WebGL2RenderingContext && document.createElement('canvas').getContext('webgl2'));
+  } catch (e) {}
+  d.classList.add('js', !reduce && gl ? 'motion' : 'static');
+  d.setAttribute('data-layout', innerWidth < 820 || innerWidth / innerHeight < 0.85 ? 'tall' : 'wide');
+})();
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site">
+  <a class="mark" href="#top" aria-label="PREPD, back to the top">PREPD</a>
+  <nav class="site-nav" aria-label="Page sections">
+    <a href="#how">How it works</a>
+    <a href="#limits">What it does not do</a>
+    <a href="#faq">Questions</a>
+  </nav>
+  <a class="btn btn-sm" href="#order">Join the waitlist</a>
+</header>
+
+<main id="main">
+
+<!-- The pinned sequence. Without motion it reads as a plain page, top to bottom. -->
+<section class="pin" id="pin" aria-label="PREPD, taken apart and put together">
+  <div class="stick">
+
+    <div class="stage-wrap" aria-hidden="true">
+      <canvas id="stage"></canvas>
+      <svg class="leaders" id="leaders" focusable="false"></svg>
+    </div>
+
+    <div class="hero" id="hero">
+      <div class="hero-top">
+        <h1 class="display" id="h1">Answers for the day the internet goes out.</h1>
+        <p class="lede">Plug it in, join its Wi-Fi, and every phone nearby has the same offline library.</p>
+      </div>
+      <div class="hero-buy">
+        <p class="price"><span class="amt">CA$149</span><span class="deliv">CA$168.99 delivered in Canada, before tax</span></p>
+        <a class="btn" href="#order">Join the waitlist</a>
+        <p class="fine">Checkout opens for tested units, Canada first. Nothing to pay now.</p>
+      </div>
+    </div>
+
+    <figure class="shot shot-hero static-only">
+      <img src="../_shared/assets/product/hero-1540.webp" width="1540" height="830" alt="Render of the PREPD case, closed, from above and one side. A black rectangular case with a window in the lid, a keyring hole at one end and a micro-USB opening in the long side.">
+      <span class="sd sd-key"><i></i><em>Keyring hole</em></span>
+      <span class="sd sd-window"><i></i><em>Lid window</em></span>
+      <span class="sd sd-usb"><i></i><em>Micro-USB opening</em></span>
+      <figcaption>Render of the finished case. Not a photograph.</figcaption>
+    </figure>
+
+    <div class="parts-block" id="parts-block">
+      <h2 class="display sec-title static-only">Five parts, one job each</h2>
+      <figure class="shot shot-exploded static-only">
+        <img src="../_shared/assets/product/exploded-1380.webp" width="1380" height="970" alt="Render of the PREPD case taken apart: the lid, the slotted aluminium plate, the circuit board and the base." loading="lazy">
+        <figcaption>Render of the parts, exploded. The microSD card is not shown.</figcaption>
+      </figure>
+      <ol class="parts" id="parts">
+        <li data-part="Lid" data-n="05"><b class="pname">Lid</b><span class="pjob">Printed ASA plastic shell</span><span class="pshort">Printed ASA shell</span></li>
+        <li data-part="Plate" data-n="04"><b class="pname">Plate</b><span class="pjob">Aluminium plate, slotted like a dog tag, seen through the window</span><span class="pshort">Dog-tag aluminium plate</span></li>
+        <li data-part="Card" data-n="03"><b class="pname">Card</b><span class="pjob">128 GB microSD: holds the library</span><span class="pshort">128 GB microSD: the library</span></li>
+        <li data-part="Board" data-n="02"><b class="pname">Board</b><span class="pjob">Raspberry Pi Zero 2 W: the computer</span><span class="pshort">Pi Zero 2 W: the computer</span></li>
+        <li data-part="Base" data-n="01"><b class="pname">Base</b><span class="pjob">Printed ASA base</span><span class="pshort">Printed ASA base</span></li>
+      </ol>
+    </div>
+
+    <div class="build motion-only" id="build" aria-hidden="true">
+      <p class="count"><span class="n" id="build-n">01</span><span class="of">/05</span></p>
+      <span class="meter"><i></i><i></i><i></i><i></i><i></i></span>
+      <p class="bname display" id="build-name">Base</p>
+      <p class="bline" id="build-line"></p>
+    </div>
+
+    <div class="turn" id="turn">
+      <h2 class="display sec-title static-only">The finished case</h2>
+      <p class="turn-line">Smaller than a credit card and about 9 mm thick. One micro-USB opening, for power. No battery inside.</p>
+      <ul class="calls" id="calls">
+        <li data-call="window"><b>Lid window</b><span>shows the plate</span></li>
+        <li data-call="usb"><b>Micro-USB opening</b><span>power in, 5 V</span></li>
+        <li data-call="key"><b>Keyring hole</b><span>so it travels with your keys</span></li>
+      </ul>
+    </div>
+
+    <div class="phones" id="phones">
+      <h2 class="display sec-title static-only">What a phone sees</h2>
+      <div class="bezel motion-only" aria-hidden="true"></div>
+
+      <figure class="ph" id="ph-find">
+        <div class="phone">
+          <div class="sb" aria-hidden="true"><span class="sb-t">7:42</span><span class="sb-i"><svg viewBox="0 0 16 12" width="14" height="11"><path d="M8 11.2 5.6 8.6a3.5 3.5 0 0 1 4.8 0zM3.6 6.4a6.4 6.4 0 0 1 8.8 0l-1.2 1.3a4.6 4.6 0 0 0-6.4 0zM1.2 3.9a9.8 9.8 0 0 1 13.6 0l-1.2 1.3a8 8 0 0 0-11.2 0z" fill="currentColor"/></svg><svg viewBox="0 0 22 12" width="20" height="11"><rect x=".6" y=".6" width="18" height="10.8" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="2.2" y="2.2" width="11" height="7.6" rx="1.4" fill="currentColor"/><rect x="19.8" y="4" width="1.6" height="4" rx=".8" fill="currentColor"/></svg></span></div>
+          <div class="ui ui-wifi">
+            <div class="ui-h"><span>Wi-Fi</span><span class="sw" aria-hidden="true"></span></div>
+            <p class="ui-sec">Networks nearby</p>
+            <ul class="nets">
+              <li class="net prepd"><span class="nm">PREPD-0001</span><span class="sub">Open network</span><svg class="sig" viewBox="0 0 16 12" width="18" height="14" aria-hidden="true"><path d="M8 11.2 5.6 8.6a3.5 3.5 0 0 1 4.8 0zM3.6 6.4a6.4 6.4 0 0 1 8.8 0l-1.2 1.3a4.6 4.6 0 0 0-6.4 0zM1.2 3.9a9.8 9.8 0 0 1 13.6 0l-1.2 1.3a8 8 0 0 0-11.2 0z" fill="currentColor"/></svg></li>
+              <li class="net"><span class="nm">Apartment 4B</span><span class="sub">Secured</span><svg class="sig dim" viewBox="0 0 16 12" width="18" height="14" aria-hidden="true"><path d="M8 11.2 5.6 8.6a3.5 3.5 0 0 1 4.8 0zM3.6 6.4a6.4 6.4 0 0 1 8.8 0l-1.2 1.3a4.6 4.6 0 0 0-6.4 0zM1.2 3.9a9.8 9.8 0 0 1 13.6 0l-1.2 1.3a8 8 0 0 0-11.2 0z" fill="currentColor"/></svg></li>
+              <li class="net"><span class="nm">garage-wifi</span><span class="sub">Secured</span><svg class="sig dim" viewBox="0 0 16 12" width="18" height="14" aria-hidden="true"><path d="M8 11.2 5.6 8.6a3.5 3.5 0 0 1 4.8 0zM3.6 6.4a6.4 6.4 0 0 1 8.8 0l-1.2 1.3a4.6 4.6 0 0 0-6.4 0z" fill="currentColor"/></svg></li>
+              <li class="net"><span class="nm">Guest</span><span class="sub">Secured</span><svg class="sig dim" viewBox="0 0 16 12" width="18" height="14" aria-hidden="true"><path d="M8 11.2 5.6 8.6a3.5 3.5 0 0 1 4.8 0z" fill="currentColor"/></svg></li>
+              <li class="net"><span class="nm">Studio 7</span><span class="sub">Secured</span><svg class="sig dim" viewBox="0 0 16 12" width="18" height="14" aria-hidden="true"><path d="M8 11.2 5.6 8.6a3.5 3.5 0 0 1 4.8 0z" fill="currentColor"/></svg></li>
+              <li class="net"><span class="nm">Other…</span><span class="sub">Join a hidden network</span></li>
+            </ul>
+          </div>
+        </div>
+        <figcaption><span class="cap-k">get.prepd / wi-fi</span>Open your phone's Wi-Fi settings. PREPD-0001 appears in the list. It is open, so there is no password to type.</figcaption>
+      </figure>
+
+      <figure class="ph" id="ph-on">
+        <div class="phone">
+          <div class="sb" aria-hidden="true"><span class="sb-t">7:42</span><span class="sb-i"><svg viewBox="0 0 16 12" width="14" height="11"><path d="M8 11.2 5.6 8.6a3.5 3.5 0 0 1 4.8 0zM3.6 6.4a6.4 6.4 0 0 1 8.8 0l-1.2 1.3a4.6 4.6 0 0 0-6.4 0zM1.2 3.9a9.8 9.8 0 0 1 13.6 0l-1.2 1.3a8 8 0 0 0-11.2 0z" fill="currentColor"/></svg><svg viewBox="0 0 22 12" width="20" height="11"><rect x=".6" y=".6" width="18" height="10.8" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="2.2" y="2.2" width="11" height="7.6" rx="1.4" fill="currentColor"/><rect x="19.8" y="4" width="1.6" height="4" rx=".8" fill="currentColor"/></svg></span></div>
+          <div class="ui ui-wifi">
+            <div class="ui-h"><span>Wi-Fi</span><span class="sw" aria-hidden="true"></span></div>
+            <p class="ui-sec">Connected</p>
+            <div class="net cur">
+              <span class="nm">PREPD-0001</span>
+              <span class="sub st">Connected</span>
+              <span class="sub ni"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><circle cx="6" cy="6" r="5.2" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M6 3.2v3.6M6 8.4v.6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>No internet</span>
+            </div>
+            <p class="ui-sec">Networks nearby</p>
+            <ul class="nets">
+              <li class="net"><span class="nm">Apartment 4B</span><span class="sub">Secured</span></li>
+              <li class="net"><span class="nm">garage-wifi</span><span class="sub">Secured</span></li>
+              <li class="net"><span class="nm">Guest</span><span class="sub">Secured</span></li>
+              <li class="net"><span class="nm">Studio 7</span><span class="sub">Secured</span></li>
+            </ul>
+          </div>
+        </div>
+        <figcaption><span class="cap-k">get.prepd / no internet</span>It says Connected, with No internet underneath. That is expected. PREPD is its own network and does not give your phone internet.</figcaption>
+      </figure>
+
+      <figure class="ph" id="ph-home">
+        <div class="phone">
+          <div class="sb sb-cream" aria-hidden="true"><span class="sb-t">7:42</span><span class="sb-i"><svg viewBox="0 0 16 12" width="14" height="11"><path d="M8 11.2 5.6 8.6a3.5 3.5 0 0 1 4.8 0zM3.6 6.4a6.4 6.4 0 0 1 8.8 0l-1.2 1.3a4.6 4.6 0 0 0-6.4 0zM1.2 3.9a9.8 9.8 0 0 1 13.6 0l-1.2 1.3a8 8 0 0 0-11.2 0z" fill="currentColor"/></svg><svg viewBox="0 0 22 12" width="20" height="11"><rect x=".6" y=".6" width="18" height="10.8" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="2.2" y="2.2" width="11" height="7.6" rx="1.4" fill="currentColor"/><rect x="19.8" y="4" width="1.6" height="4" rx=".8" fill="currentColor"/></svg></span></div>
+          <img src="../_shared/assets/screens/device-home.webp" width="600" height="1231" alt="The PREPD home page on a phone. It lists Emergency, Ready Check, Library, Maps, Kids, Calm and Files." decoding="async">
+        </div>
+        <figcaption><span class="cap-k">get.prepd</span>Open get.prepd in your browser. Many phones offer to open it for you. No app, no account, nothing to install.</figcaption>
+      </figure>
+
+      <figure class="ph" id="ph-emergency">
+        <div class="phone">
+          <div class="sb sb-cream" aria-hidden="true"><span class="sb-t">7:42</span><span class="sb-i"><svg viewBox="0 0 16 12" width="14" height="11"><path d="M8 11.2 5.6 8.6a3.5 3.5 0 0 1 4.8 0zM3.6 6.4a6.4 6.4 0 0 1 8.8 0l-1.2 1.3a4.6 4.6 0 0 0-6.4 0zM1.2 3.9a9.8 9.8 0 0 1 13.6 0l-1.2 1.3a8 8 0 0 0-11.2 0z" fill="currentColor"/></svg><svg viewBox="0 0 22 12" width="20" height="11"><rect x=".6" y=".6" width="18" height="10.8" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="2.2" y="2.2" width="11" height="7.6" rx="1.4" fill="currentColor"/><rect x="19.8" y="4" width="1.6" height="4" rx=".8" fill="currentColor"/></svg></span></div>
+          <img src="../_shared/assets/screens/device-emergency.webp" width="600" height="1231" alt="The PREPD emergency page. If someone is in danger, call 911. Below are numbers for your area, with a Canada and United States choice, a province picker set to British Columbia, the 9-8-8 crisis line and poison help." decoding="async">
+        </div>
+        <figcaption><span class="cap-k">get.prepd / emergency</span>Emergency: if someone is in danger, call now. Numbers for your province or state, a crisis line and poison help.</figcaption>
+      </figure>
+
+      <figure class="ph" id="ph-explore">
+        <div class="phone">
+          <div class="sb sb-cream" aria-hidden="true"><span class="sb-t">7:42</span><span class="sb-i"><svg viewBox="0 0 16 12" width="14" height="11"><path d="M8 11.2 5.6 8.6a3.5 3.5 0 0 1 4.8 0zM3.6 6.4a6.4 6.4 0 0 1 8.8 0l-1.2 1.3a4.6 4.6 0 0 0-6.4 0zM1.2 3.9a9.8 9.8 0 0 1 13.6 0l-1.2 1.3a8 8 0 0 0-11.2 0z" fill="currentColor"/></svg><svg viewBox="0 0 22 12" width="20" height="11"><rect x=".6" y=".6" width="18" height="10.8" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="2.2" y="2.2" width="11" height="7.6" rx="1.4" fill="currentColor"/><rect x="19.8" y="4" width="1.6" height="4" rx=".8" fill="currentColor"/></svg></span></div>
+          <img src="../_shared/assets/screens/device-explore.webp" width="600" height="1231" alt="The PREPD library page, Browse by topic. It has a topic filter, topic buttons and a Medical and health group at the top." decoding="async">
+        </div>
+        <figcaption><span class="cap-k">get.prepd / library</span>Browse by topic: every book in the library, grouped by subject, with a library search across all of them.</figcaption>
+      </figure>
+
+      <figure class="ph" id="ph-calm">
+        <div class="phone">
+          <div class="sb sb-cream" aria-hidden="true"><span class="sb-t">7:42</span><span class="sb-i"><svg viewBox="0 0 16 12" width="14" height="11"><path d="M8 11.2 5.6 8.6a3.5 3.5 0 0 1 4.8 0zM3.6 6.4a6.4 6.4 0 0 1 8.8 0l-1.2 1.3a4.6 4.6 0 0 0-6.4 0zM1.2 3.9a9.8 9.8 0 0 1 13.6 0l-1.2 1.3a8 8 0 0 0-11.2 0z" fill="currentColor"/></svg><svg viewBox="0 0 22 12" width="20" height="11"><rect x=".6" y=".6" width="18" height="10.8" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="2.2" y="2.2" width="11" height="7.6" rx="1.4" fill="currentColor"/><rect x="19.8" y="4" width="1.6" height="4" rx=".8" fill="currentColor"/></svg></span></div>
+          <img src="../_shared/assets/screens/device-calm.webp" width="600" height="1231" alt="The PREPD calm page, Take a moment. It has a slow breathing circle and a list of five things you can sense." decoding="async">
+        </div>
+        <figcaption><span class="cap-k">get.prepd / calm</span>Calm: a slow breathing circle and five things you can sense, for a stressful hour.</figcaption>
+      </figure>
+    </div>
+
+    <p class="cue motion-only" id="cue" aria-hidden="true"><span class="cue-line"></span>Scroll to put it together</p>
+    <p class="render-note motion-only" id="render-note" aria-hidden="true">3D render</p>
+  </div>
+</section>
+
+<section class="sec sec-how" id="how" aria-labelledby="how-h">
+        <h2 class="display sec-title" id="how-h">Three steps. No app.</h2>
+        <ol class="steps">
+          <li>
+            <span class="step-n">Step 1</span>
+            <h3>Plug it in</h3>
+            <p>Any USB power source works: a wall adapter, a car adapter or a power bank. It takes micro-USB at 5 V. There is no battery inside.</p>
+          </li>
+          <li>
+            <span class="step-n">Step 2</span>
+            <h3>Join its Wi-Fi</h3>
+            <p>It makes its own network, named PREPD plus four digits, like <span class="mono">PREPD-0001</span>. The network is open, so there is no password. It is 2.4 GHz only.</p>
+          </li>
+          <li>
+            <span class="step-n">Step 3</span>
+            <h3>Open get.prepd</h3>
+            <p>Type <span class="mono">get.prepd</span> into your phone's browser. Many phones offer to open it for you. There is no app, no account and no subscription.</p>
+          </li>
+        </ol>
+        <p class="aside">Everyone nearby can do the same with nothing installed, so the whole household reads the same library. Phones will say <q>No internet</q>. That is expected: PREPD is its own network and does not connect you to the internet.</p>
+      </section>
+
+      <section class="sec sec-lib" id="library" aria-labelledby="lib-h">
+        <div class="lib-head">
+          <h2 class="display sec-title" id="lib-h">What is on it</h2>
+          <p class="lead">A 128 GB card holds the whole library. Here it is in the order a parent is likely to reach for it.</p>
+        </div>
+        <dl class="index">
+          <div class="idx">
+            <dt>If someone is hurt or ill</dt>
+            <dd>Medical and first aid references, written for clinicians and readable by the rest of us. <span class="src">MDWiki, WikEM</span></dd>
+          </div>
+          <div class="idx">
+            <dt>Fixing, building, growing, cooking</dt>
+            <dd>How-to books and community answers on repairs, water, power, food and gardens, with USDA nutrition data. <span class="src">Wikibooks, Stack Exchange, Appropedia, Energypedia</span></dd>
+          </div>
+          <div class="idx">
+            <dt>Where you are, where to go</dt>
+            <dd>Offline maps of North America and travel guides. <span class="src">OpenStreetMap, Wikivoyage</span></dd>
+          </div>
+          <div class="idx">
+            <dt>Looking things up</dt>
+            <dd>Encyclopedia articles for the questions nobody planned for. <span class="src">Wikipedia, Wikispecies</span></dd>
+          </div>
+          <div class="idx">
+            <dt>Before and during</dt>
+            <dd>United States federal preparedness guidance. <span class="src">ready.gov</span></dd>
+          </div>
+          <div class="idx">
+            <dt>Built in to the device</dt>
+            <dd>Emergency numbers by province or state, a Ready Check, a calm breathing page, and files you can open over USB.</dd>
+          </div>
+        </dl>
+        <p class="aside">Official Government of Canada, provincial and state guides are not stored on the device. The quick-start card in the box links to them, so you can save the official versions to your phone while you still have internet.</p>
+      </section>
+
+      <section class="sec sec-limits" id="limits" aria-labelledby="lim-h">
+        <div class="lim-head">
+          <h2 class="display sec-title" id="lim-h">What it does not do</h2>
+          <p class="lead">These limits are part of the product. Read them before you order.</p>
+        </div>
+        <table class="datasheet">
+          <caption class="sr-only">What PREPD does not do, and what that means in practice</caption>
+          <thead><tr><th scope="col">It does not</th><th scope="col">So</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Give phones internet</th><td>Other apps stop working while a phone is connected to it. The phone says <q>No internet</q>. That is expected.</td></tr>
+            <tr><th scope="row">Run on a battery</th><td>It needs USB power, 5 V through micro-USB. A power bank works. Your phone needs charge too.</td></tr>
+            <tr><th scope="row">Call for help</th><td>It is not a phone or a radio. Call emergency services first if you can.</td></tr>
+            <tr><th scope="row">Keep out water and dust</th><td>It is not waterproof or dustproof. Keep it in a sealed bag in your kit.</td></tr>
+            <tr><th scope="row">Keep its Wi-Fi private</th><td>The network is open. Anyone in range can join and read the library, so it holds no personal data.</td></tr>
+            <tr><th scope="row">Reach 5 GHz-only devices</th><td>The network is 2.4 GHz only. A device that only does 5 GHz cannot join.</td></tr>
+            <tr><th scope="row">Update itself</th><td>The library is a snapshot, fixed when the unit is built.</td></tr>
+            <tr><th scope="row">Keep its memory card forever</th><td>Memory cards wear out. Open it once a year, and tell us if it stops opening.</td></tr>
+            <tr><th scope="row">Replace medical advice</th><td>It is reference material, not medical advice.</td></tr>
+            <tr><th scope="row">Stay close to people</th><td>Keep it 20 cm (8 in) from people while it is on.</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="sec sec-ready" id="ready-check" aria-labelledby="rc-h">
+        <div class="rc-panel">
+          <div class="ready-copy">
+            <h2 class="display sec-title" id="rc-h">Ready Check</h2>
+            <p class="lead">A free checklist and a one-page family plan. It works without a PREPD.</p>
+            <p>Seventy-seven items in plain language, with Canadian and US figures, and every item sourced. Your ticks and answers stay on your device. Nothing is sent anywhere.</p>
+            <a class="link" href="#ready-check" data-mock>Open Ready Check</a>
+            <p class="fine">Preview: the live page will open from here.</p>
+          </div>
+          <div class="rc-sheet">
+            <p class="rc-n" aria-hidden="true"><b>77</b><span>checklist items</span></p>
+            <div class="plan" aria-label="Example questions from the family plan">
+              <p class="plan-h">From the family plan</p>
+              <ul>
+                <li><i aria-hidden="true"></i>Where do we meet if we cannot get home?</li>
+                <li><i aria-hidden="true"></i>Who is our contact outside the area?</li>
+                <li><i aria-hidden="true"></i>Who collects the children, and from where?</li>
+                <li><i aria-hidden="true"></i>Where are the water shut-off and the main power switch?</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec sec-specs" id="specs" aria-labelledby="sp-h">
+        <h2 class="display sec-title" id="sp-h">Specifications</h2>
+        <dl class="specs">
+          <div><dt>Computer</dt><dd>Raspberry Pi Zero 2 W</dd></div>
+          <div><dt>Storage</dt><dd>128 GB microSD card, holding the whole library</dd></div>
+          <div><dt>Case</dt><dd>Printed ASA plastic. One micro-USB opening, for power. An aluminium plate (slotted, like a dog tag) sits behind a window in the lid</dd></div>
+          <div><dt>Size</dt><dd>Smaller than a credit card, about 9 mm thick</dd></div>
+          <div><dt>Power</dt><dd>Micro-USB, 5 V, from any USB power source. No battery inside</dd></div>
+          <div><dt>Wi-Fi</dt><dd>Its own network: open, no password, 2.4 GHz only, named PREPD plus four digits</dd></div>
+          <div><dt>Address</dt><dd class="mono">get.prepd</dd></div>
+          <div><dt>Software</dt><dd>No app, no account, no subscription</dd></div>
+          <div><dt>Library</dt><dd>A snapshot, fixed when the unit is built</dd></div>
+          <div><dt>Made</dt><dd>Assembled in British Columbia, Canada, by Off Grid Node Technologies Ltd.</dd></div>
+        </dl>
+      </section>
+
+      <section class="sec sec-why" id="why" aria-labelledby="why-h">
+        <h2 class="display sec-title" id="why-h">Why we made it</h2>
+        <blockquote class="pull">
+          <p>After one too many outages, we asked why everything we would need in an emergency sits behind an internet connection that fails exactly when we need it.</p>
+        </blockquote>
+        <div class="why-body">
+          <p>We live in British Columbia, in wildfire country and on the edge of the Cascadia Subduction Zone. We know winter storms that knock out power for days. PREPD is the thing we wanted in the drawer when that happens: small, built and tested, and honest about what it cannot do.</p>
+          <p class="sign">Off Grid Node Technologies Ltd., British Columbia</p>
+        </div>
+      </section>
+
+      <section class="sec sec-order" id="order" aria-labelledby="ord-h">
+        <h2 class="display sec-title" id="ord-h">Get one</h2>
+        <div class="order-grid">
+          <div class="order-price">
+            <p class="big">CA$149</p>
+            <p class="order-line"><b>CA$168.99 delivered in Canada</b>, before tax. That is CA$149 plus CA$19.99 for tracked shipping.</p>
+            <p class="order-line"><b>US$109</b> plus US$22.99 for tracked shipping. The United States opens after a customs check, Canada first.</p>
+            <ul class="terms">
+              <li>Cancel for a full refund any time before it ships.</li>
+              <li>30-day returns in original condition and packaging. You pay return shipping.</li>
+              <li>Checkout is hosted by Stripe. We never see your card number.</li>
+              <li>Checkout opens only for units that have passed testing.</li>
+            </ul>
+          </div>
+          <form class="wait" id="wait" novalidate>
+            <h3 class="wait-h">Join the waitlist</h3>
+            <p class="wait-p">We send one email when checkout opens. Nothing to pay now.</p>
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="name@example.com" aria-describedby="email-msg">
+            <p class="msg" id="email-msg" role="status"></p>
+            <button class="btn btn-dark" type="submit">Join the waitlist</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="sec sec-faq" id="faq" aria-labelledby="faq-h">
+  <h2 class="display sec-title" id="faq-h">Questions</h2>
+  <div class="sec-body">
+    <div class="faq">
+      <details>
+        <summary><span>My phone says “No internet”. Is it broken?</span></summary>
+        <p>No. That is expected. Your phone is connected to PREPD, which is its own network and does not give phones internet access. Open get.prepd in the browser and the library loads. Other apps stop working while you are connected. Switch back to your usual network to use them.</p>
+      </details>
+      <details>
+        <summary>Why not use a free app?</summary>
+        <p>Use one as well. An app only helps the phone it is installed on, and only if it was set up before the outage. PREPD is for the rest of the household, who can join its Wi-Fi with nothing installed.</p>
+      </details>
+      <details>
+        <summary>Why not keep a printed book?</summary>
+        <p>Keep one. Paper never needs power. PREPD adds search, a much bigger library and maps. Use both, and keep the family plan on paper.</p>
+      </details>
+      <details>
+        <summary>Why not build one myself?</summary>
+        <p>You can. The parts cost roughly CA$129 to 140, plus a few hours. Ours comes built and tested, and with a person to ask.</p>
+      </details>
+      <details>
+        <summary>Can anyone nearby join its Wi-Fi?</summary>
+        <p>Yes. The network is open, with no password, so anyone in range can join and read the library. That is why it holds no personal data.</p>
+      </details>
+      <details>
+        <summary>What powers it?</summary>
+        <p>Any USB power source through the micro-USB opening, at 5 V: a wall adapter, a car adapter or a power bank. There is no battery inside. Your phone needs some charge too.</p>
+      </details>
+      <details>
+        <summary>Does the library update?</summary>
+        <p>No. It is a snapshot, fixed when the unit is built. It does not update itself.</p>
+      </details>
+      <details>
+        <summary>What if the memory card stops working?</summary>
+        <p>Memory cards wear out. Open PREPD once a year to check it, and tell us if it stops opening.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot" id="footer">
+  <div class="foot-main">
+    <p class="foot-name">Off Grid Node Technologies Ltd.</p>
+    <p>British Columbia, Canada</p>
+    <p><a href="mailto:support@offgridnode.com">support@offgridnode.com</a></p>
+  </div>
+  <nav class="foot-nav" aria-label="Footer">
+    <a href="#footer" data-mock>Shipping and returns</a>
+    <a href="#footer" data-mock>Privacy</a>
+    <a href="#footer" data-mock>Terms</a>
+    <a href="#footer" data-mock>Content attribution</a>
+    <a href="#footer" data-mock>About</a>
+  </nav>
+  <p class="foot-note">Images of the PREPD case on this page are renders. They will be replaced by photographs of a finished unit. This page is a design preview, so its links and form do nothing.</p>
+  <p class="foot-live" id="foot-live" role="status"></p>
+</footer>
+
+<script src="../_shared/engine/prepd-assembly-glb.js"></script>
+<script src="../_shared/engine/prepd-stage.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
